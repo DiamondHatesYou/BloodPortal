@@ -1,0 +1,14 @@
+node_modules
+dist
+build
+.git
+.gitignore
+Dockerfile
+.env
+.env.local
+.env.development
+.env.production
+npm-debug.log
+yarn-error.log
+.vscode
+.idea
